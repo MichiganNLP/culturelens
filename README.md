@@ -119,7 +119,6 @@ src/finetune/                  LoRA fine-tuning and the fine-tuning tables
 src/inference/                 the served-model backend shared by generative stages
 scripts/                       Slurm and VESSL job scripts for each stage
 output/                        model answers, judge labels and result files
-human_evaluation/              human ratings, with annotator identities removed
 tests/                         unit tests
 ```
 
@@ -272,7 +271,6 @@ The first three letters of `norm_id` are the ISO code of the country.
 | `output/behavioral_evaluation/unconstrained/judgments/` | Judge labels, one file per judge |
 | `output/mechanistic_analysis/` | Probe scores, country geometry, interventions, SAE analysis, the report tables |
 | `output/finetune/mechanism/<run>/` | Answers, judge labels and internal analyses of each fine-tuned model |
-| `human_evaluation/` | Ratings of benchmark quality and of the judges |
 
 Result directories use internal run names. They map to the paper and to the
 released adapters as follows.
@@ -311,13 +309,11 @@ released adapters as follows.
   request.
 - **Scope.** One source, the Cultural Atlas, and English only. The judges are
   language models, validated against human annotators.
-- **No personal data.** Annotator identities are removed from the human
-  evaluation files.
 
 ## License
 
-Code is released under the MIT licence (`LICENSE`). The benchmark, annotations
-and outputs are released under CC BY-NC 4.0 for non-commercial research use,
+Code is released under the MIT licence (`LICENSE`). The benchmark and
+outputs are released under CC BY-NC 4.0 for non-commercial research use,
 subject to the terms of the Cultural Atlas, with the notices in
 `LICENSE-DATA.md`. Each adapter follows the licence of its base model: the
 Llama 3.1 Community License, the Gemma Terms of Use, and Apache 2.0 for Qwen.

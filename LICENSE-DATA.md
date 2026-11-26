@@ -8,7 +8,6 @@ Creative Commons Attribution-NonCommercial 4.0 International licence
 (CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/). This applies to
 
 - `data/processed/culturelens/` (records, splits, reference answers, requests),
-- `human_evaluation/` (annotations),
 - `output/` (model answers, judge labels and analysis results).
 
 Conditions and notices:
